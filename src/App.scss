@@ -1,0 +1,68 @@
+@use './styles/variables' as  *;
+
+main {
+  background-color: $white;
+  border-radius: $size-100;
+  padding: $size-300;
+  color: var(--color-text-primary);
+  display: flex;
+  flex-direction: column;
+  gap: $size-300;
+  max-width: calc(600 / 16 * 1rem);
+
+  header {
+    display: flex;
+    align-items: center;
+    gap: $size-300;
+
+    img {
+      width: $size-300;
+      height: $size-300;
+    }
+
+    h1 {
+      font-size: $size-400;
+    }
+  }
+
+  .question-group {
+    .question-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: $size-300;
+
+      h2 {
+        font-size: $size-200;
+        font-weight: 600;
+      }
+
+      button {
+        width: $size-300;
+        height: $size-300;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 50%;
+        border: none;
+      }
+    }
+
+    p {
+      font-size: $size-175;
+      line-height: 1.5;
+      color: var(--color-text-secondary);
+      margin-top: $size-300;
+      margin-bottom: $size-300;
+      display: none;
+
+      &.open {
+        display: block;
+      }
+    }
+
+    &:not(:last-child) {
+      border-bottom: 1px solid $purple-100;
+    }
+  }
+}

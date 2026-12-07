@@ -1,0 +1,13 @@
+@use 'variables' as *;
+
+:root {
+  --color-bg-body: #{$purple-100};
+  --color-text-primary: #{$purple-950};
+  --color-text-secondary: #{$purple-600};
+
+  // responsive background patterns
+  --bg-pattern: url('../assets/icons/background-pattern-mobile.svg');
+  @media (min-width: $breakpoint-tablet) {
+    --bg-pattern: url('../assets/icons/background-pattern-desktop.svg');
+  }
+}

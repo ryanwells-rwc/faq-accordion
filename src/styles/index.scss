@@ -1,0 +1,54 @@
+@use 'variables';
+@use 'theme';
+
+@font-face {
+  font-family: 'WorkSans';
+  src: url('../assets/fonts/WorkSans-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'WorkSans';
+  src: url('../assets/fonts/WorkSans-Italic-VariableFont_wght.ttf') format('truetype');
+  font-weight: 100 900;
+  font-style: italic;
+  font-display: swap;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
+
+* {
+  margin: 0;
+}
+
+body {
+  font-family: 'WorkSans', sans-serif;
+  letter-spacing: 0;
+  color: var(--color-text-primary);
+  background-color: var(--color-bg-body);
+  min-height: 100vh;
+  position: relative;
+  display: flex;
+  justify-content: center;
+  padding: calc(130.5 / 16 * 1rem) variables.$size-300;
+
+  &::before {
+    content: '';
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    pointer-events: none;
+    background-image: var(--bg-pattern);
+    background-repeat: no-repeat;
+    background-position: top center;
+    background-size: 100% auto;
+  }
+}
+
+input, button, textarea, select {
+  font-family: inherit;
+}
