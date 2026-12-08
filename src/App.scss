@@ -9,6 +9,7 @@ main {
   flex-direction: column;
   gap: $size-300;
   max-width: calc(600 / 16 * 1rem);
+  box-shadow: 0 32px 56px rgba(56, 17, 63, 0.15);
 
   header {
     display: flex;
@@ -35,6 +36,11 @@ main {
       h2 {
         font-size: $size-200;
         font-weight: 600;
+
+        &:hover {
+          color: $violet-600;
+          transition: color 0.3s ease-in-out;
+        }
       }
 
       button {
@@ -45,6 +51,23 @@ main {
         justify-content: center;
         border-radius: 50%;
         border: none;
+
+        &:hover {
+          cursor: pointer;
+        }
+
+        &:focus-visible {
+          outline: 2px solid $violet-600;
+          outline-offset: 2px;
+        }
+      }
+
+      &:hover {
+        cursor: pointer;
+      }
+
+      &:not(:last-child).closed {
+        margin-bottom: $size-300;
       }
     }
 
@@ -54,10 +77,14 @@ main {
       color: var(--color-text-secondary);
       margin-top: $size-300;
       margin-bottom: $size-300;
-      display: none;
+      //display: none;
+      overflow: hidden;
+      max-height: 0;
+      transition: max-height 0.5s ease-in-out;
 
       &.open {
-        display: block;
+        //display: block;
+        max-height: 200px;
       }
     }
 
