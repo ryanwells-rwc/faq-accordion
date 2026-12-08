@@ -93,3 +93,43 @@ main {
     }
   }
 }
+
+@media (min-width: $breakpoint-tablet) {
+  main {
+    border-radius: $size-200;
+    padding: $size-500;
+
+    header {
+      margin-bottom: $size-400;
+
+      img {
+        width: $size-500;
+        height: $size-500;
+      }
+
+      h1 {
+        font-size: $size-700;
+        line-height: calc(66 / 16 * 1rem);
+      }
+    }
+
+    .question-group {
+      .question-header {
+        h2 {
+          font-size: $size-225;
+          line-height: calc(21 / 16 * 1rem);
+        }
+
+        button {
+          width: $size-375;
+          height: $size-375;
+        }
+      }
+
+      p {
+        font-size: $size-200;
+        line-height: $size-300;
+      }
+    }
+  }
+}
