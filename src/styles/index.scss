@@ -32,23 +32,35 @@ body {
   background-color: var(--color-bg-body);
   min-height: 100vh;
   position: relative;
-  display: flex;
-  justify-content: center;
+  display: grid;
+  place-items: center;
   padding: calc(130.5 / 16 * 1rem) variables.$size-300;
 
   &::before {
     content: '';
     position: fixed;
-    inset: 0;
+    //inset: 0;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: calc(232 / 16 * 1rem);
     z-index: -1;
     pointer-events: none;
     background-image: var(--bg-pattern);
     background-repeat: no-repeat;
     background-position: top center;
-    background-size: 100% auto;
+    background-size: cover;
   }
 }
 
 input, button, textarea, select {
   font-family: inherit;
+}
+
+@media (min-width: variables.$breakpoint-desktop) {
+  body {
+    &::before {
+      height: calc(320 / 16 * 1rem);
+    }
+  }
 }
