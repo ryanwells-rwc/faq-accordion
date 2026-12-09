@@ -36,10 +36,10 @@ main {
       h2 {
         font-size: $size-200;
         font-weight: 600;
+        transition: color 0.3s ease-in-out;
 
         &:hover {
           color: $violet-600;
-          transition: color 0.3s ease-in-out;
         }
       }
 
@@ -77,13 +77,11 @@ main {
       color: var(--color-text-secondary);
       margin-top: $size-300;
       margin-bottom: $size-300;
-      //display: none;
       overflow: hidden;
       max-height: 0;
       transition: max-height 0.5s ease-in-out;
 
       &.open {
-        //display: block;
         max-height: 200px;
       }
     }
