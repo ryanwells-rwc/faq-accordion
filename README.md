@@ -31,8 +31,8 @@ Users should be able to:
 
 ### Links
 
-- Solution URL: [Add solution URL here](https://your-solution-url.com)
-- Live Site URL: [Add live site URL here](https://your-live-site-url.com)
+- Solution URL: [GitHub](https://github.com/ryanwells-rwc/faq-accordion)
+- Live Site URL: [Vercel](https://faq-accordion-y7f8.vercel.app/)
 
 ## My process
 
